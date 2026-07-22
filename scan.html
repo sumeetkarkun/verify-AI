@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VERIFY AI | AI Scanning</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="grid"></div>
+
+<div class="particles">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+<section class="scan-page">
+
+    <h1>
+        <i class="fa-solid fa-microchip"></i>
+        VERIFY AI
+    </h1>
+
+    <p>
+        Artificial Intelligence Document Verification Engine
+    </p>
+
+    <div class="scanner">
+
+        <div class="scanner-rings">
+            <div class="scan-ring ringA"></div>
+            <div class="scan-ring ringB"></div>
+            <div class="scan-ring ringC"></div>
+        </div>
+
+        <div class="document-preview">
+
+    <img id="previewImage" src="" alt="Uploaded Document">
+
+    <h3 id="documentName">Uploaded Document</h3>
+
+</div>
+
+        <div class="laser"></div>
+
+    </div>
+
+    <div class="progress-area">
+
+        <div class="progress-header">
+            <span id="currentTask">
+                Initializing AI Engine...
+            </span>
+
+            <span id="percent">
+                0%
+            </span>
+        </div>
+
+        <div class="progress-bar">
+            <div id="progressFill"></div>
+        </div>
+
+    </div>
+
+    <div class="steps">
+
+        <div class="step active">
+            <i class="fa-solid fa-microchip"></i>
+            <span>Initializing AI Engine</span>
+        </div>
+
+        <div class="step">
+            <i class="fa-solid fa-file-lines"></i>
+            <span>Reading Document</span>
+        </div>
+
+        <div class="step">
+            <i class="fa-solid fa-eye"></i>
+            <span>OCR Recognition</span>
+        </div>
+
+        <div class="step">
+            <i class="fa-solid fa-qrcode"></i>
+            <span>QR Validation</span>
+        </div>
+
+        <div class="step">
+            <i class="fa-solid fa-user-check"></i>
+            <span>Face Verification</span>
+        </div>
+
+        <div class="step">
+            <i class="fa-solid fa-fingerprint"></i>
+            <span>Security Analysis</span>
+        </div>
+
+        <div class="step">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <span>Forgery Detection</span>
+        </div>
+
+        <div class="step">
+            <i class="fa-solid fa-brain"></i>
+            <span>Generating Confidence</span>
+        </div>
+
+        <div class="step">
+            <i class="fa-solid fa-circle-check"></i>
+            <span>Verification Complete</span>
+        </div>
+
+    </div>
+
+    <div class="terminal">
+
+        <div class="terminal-title">
+            AI Console
+        </div>
+
+        <div id="terminalOutput">
+            <p>> Booting VERIFY AI...</p>
+        </div>
+
+    </div>
+
+</section>
+
+<script src="scan.js"></script>
+
+</body>
+</html>

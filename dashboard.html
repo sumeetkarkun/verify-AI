@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VERIFY AI | Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="grid"></div>
+
+<section class="dashboard">
+
+    <h1>
+        <i class="fa-solid fa-chart-line"></i>
+        VERIFY AI Dashboard
+    </h1>
+
+    <p>
+        Artificial Intelligence Verification Analytics
+    </p>
+
+    <!-- Statistics Cards -->
+
+    <div class="dashboard-cards">
+
+        <div class="dashboard-card">
+
+            <i class="fa-solid fa-file-lines"></i>
+
+            <h2 id="totalDocs">0</h2>
+
+            <span>Total Documents</span>
+
+        </div>
+
+        <div class="dashboard-card">
+
+            <i class="fa-solid fa-circle-check"></i>
+
+            <h2 id="verifiedDocs">0</h2>
+
+            <span>Verified</span>
+
+        </div>
+
+        <div class="dashboard-card">
+
+            <i class="fa-solid fa-circle-xmark"></i>
+
+            <h2 id="fakeDocs">0</h2>
+
+            <span>Fake</span>
+
+        </div>
+
+        <div class="dashboard-card">
+
+            <i class="fa-solid fa-brain"></i>
+
+            <h2 id="accuracy">99%</h2>
+
+            <span>AI Accuracy</span>
+
+        </div>
+
+    </div>
+
+    <!-- Recent Scan -->
+
+    <div class="history">
+
+        <h2>
+            <i class="fa-solid fa-clock-rotate-left"></i>
+            Latest Verification
+        </h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Document</th>
+
+                    <th>Status</th>
+
+                    <th>Confidence</th>
+
+                    <th>Time</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="historyBody">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <button class="next-btn" onclick="window.location.href='index.html'">
+
+        <i class="fa-solid fa-house"></i>
+
+        Back to Home
+
+    </button>
+
+</section>
+
+<script src="dashboard.js"></script>
+
+</body>
+</html>
